@@ -20,6 +20,7 @@ drifted=() missing_list=()
 mask() { # mask <repo-relative-source> ; reads stdin
     case "$1" in
         .zshrc)      sed -E 's/^(export [A-Z_]*_API_KEY=).*/\1/' ;;
+        pi/settings.json) jq -S 'del(.deviceId)' ;;
         pi/mcp.json) jq -S '.mcpServers.context7.args |= map(if test("^ctx7sk") then "" else . end)' ;;
         openviking/ov.conf)
             jq -S 'del(.server.root_api_key, .vlm.api_key)' ;;

@@ -2,13 +2,15 @@
   "mcpServers": {
     "playwright": {
       "command": "npx",
-      "args": ["@playwright/mcp@latest"]
+      "args": [
+        "@playwright/mcp@0.0.86"
+      ]
     },
     "context7": {
       "command": "npx",
       "args": [
         "-y",
-        "@upstash/context7-mcp",
+        "@upstash/context7-mcp@4.7.3",
         "--api-key",
         ""
       ]

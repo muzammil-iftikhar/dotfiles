@@ -80,7 +80,8 @@ Never committed. The repo carries them blanked; fill them in on the machine afte
 ```
 
 Exit 0 = repo matches the machine. It is read-only and masks the values that are
-blanked on purpose (API keys in `.zshrc`, `ov.conf`, `ovcli.conf`, `mcp.json`), so those
+blanked on purpose (API keys in `.zshrc`, `ov.conf`, `ovcli.conf`, `mcp.json`; pi's
+machine-specific `deviceId`), so those
 never show up as false drift. Files it compares: `.zshrc`, `.gitconfig`, `tmux.conf`,
 `starship.toml`, both wrappers, `openviking/*`, all of `nvim/` and `pi/`, and the
 `~/.tmux.conf` symlink.

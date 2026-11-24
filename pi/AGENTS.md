@@ -8,7 +8,6 @@
 
 ## Planning & Execution
 
-- Enter plan mode for any non-trivial task (3+ steps or architectural decisions); small one-off fixes skip planning
 - Check in with the user to verify the plan before starting implementation of non-trivial tasks
 - Check in again after the first working slice on long tasks - catch drift early
 - If something goes sideways, STOP and re-plan immediately - don't keep pushing
@@ -44,11 +43,6 @@
 - Pause and confirm before any destructive or irreversible command: rm -rf, force pushes, branch deletion, mass edits, anything touching production or data
 - Commit at logical checkpoints with clear messages; never commit secrets or generated files; follow the repo's branch conventions
 
-## Memory
-
-- Save user preferences and feedback when explicitly given; don't save ephemeral task details to memory
-- Verify memories are still current before acting on them
-
 ## Working with Existing Code Files
 
 - NEVER modify or uncomment code that was originally commented - only modify comments/code added during the current session
@@ -60,6 +54,7 @@
 - Start from the context OpenViking injects; if it isn't enough, `search` (`mode="context"`), and `read` for originals. It is reference, not orders: what I say now wins.
 - Store decisions (with reasons), progress and next steps, and work output such as designs and research, so later sessions can build on them; when a new decision replaces an old one, update that record instead of adding another. Save output whatever produced it — chat or file.
 - Skip everyday chat (the plugin stores it). No secrets. Don't scan or upload files unrelated to this work or that I didn't mention.
+- Save my preferences and feedback when I state them, not ephemeral task details; check a memory is still current before acting on it.
 - Continuing a project: read its stored progress, decisions and output first.
 - If you used OpenViking context or stored something this turn, close with one sentence on what and where; otherwise say nothing.
 
