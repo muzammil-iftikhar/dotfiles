@@ -53,12 +53,11 @@ export XDG_CONFIG_HOME="$HOME/.config"
 export TMUX_NAVIGATOR_SAVE_ON_SWITCH=2
 
 # Ai env variables
-export OPENROUTER_API_KEY=""
-export OPENAI_API_KEY=""
-export OLLAMA_API_KEY=Ollama
-export GEMINI_API_KEY=""
-export CHUTES_OPENAI_API_KEY=""
-export MINIMAX_API_KEY=""
+export OPENROUTER_API_KEY=
+export OPENAI_API_KEY=
+export GEMINI_API_KEY=
+export CHUTES_OPENAI_API_KEY=
+export MINIMAX_API_KEY=
 
 # Vagrant wsl env variables
 export VAGRANT_WSL_ENABLE_WINDOWS_ACCESS="1"
