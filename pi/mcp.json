@@ -1,11 +1,5 @@
 {
   "mcpServers": {
-    "playwright": {
-      "command": "npx",
-      "args": [
-        "@playwright/mcp@0.0.86"
-      ]
-    },
     "context7": {
       "command": "npx",
       "args": [
@@ -13,6 +7,26 @@
         "@upstash/context7-mcp@4.7.3",
         "--api-key",
         ""
+      ]
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@1.16.0",
+        "--no-usage-statistics",
+        "--no-performance-crux",
+        "--headless"
+      ]
+    },
+    "chrome-devtools-live": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@1.16.0",
+        "--no-usage-statistics",
+        "--no-performance-crux",
+        "--autoConnect"
       ]
     }
   }

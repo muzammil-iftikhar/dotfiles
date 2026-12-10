@@ -598,8 +598,9 @@ function updateStatus(
   // Footer is the health marker only: server reachable and openviking_* tools
   // registered. Details live in /viking.
   const healthy = connected === true && toolsReady === true;
+  const status = healthy ? "OV \u2713" : "OV \u2717";
   try {
-    setter("openviking", healthy ? "OV \u2713" : "OV \u2717");
+    setter("openviking", status);
   } catch {
     // Best effort; pi API shape may vary across fast-moving versions.
   }

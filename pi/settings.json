@@ -6,7 +6,6 @@
   "enabledModels": [],
   "packages": [
     "npm:pi-web-access",
-    "git:github.com/pasky/chrome-cdp-skill@v1.0.1",
     "git:github.com/DietrichGebert/ponytail",
     "git/github.com/latentminds-ai/pi-quotas",
     "npm:@plannotator/pi-extension",
