@@ -28,6 +28,12 @@
         "--no-performance-crux",
         "--autoConnect"
       ]
+    },
+    "deja": {
+      "args": [
+        "mcp"
+      ],
+      "command": "/home/muzammil/.local/bin/deja"
     }
   }
 }
