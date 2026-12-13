@@ -41,6 +41,7 @@
 - Never resurrect or uncomment code I commented out - only touch comments or code added in this session
 - Asked to "uncomment"? First prove which lines were originally commented and which were added now; if unsure, ask
 
+
 <!-- openviking:start -->
 
 ## Working with OpenViking
