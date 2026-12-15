@@ -26,7 +26,8 @@
         "chrome-devtools-mcp@1.16.0",
         "--no-usage-statistics",
         "--no-performance-crux",
-        "--autoConnect"
+        "--browserUrl",
+        "http://127.0.0.1:9222"
       ]
     }
   }
