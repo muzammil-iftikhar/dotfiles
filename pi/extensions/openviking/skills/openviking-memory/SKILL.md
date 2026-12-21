@@ -13,6 +13,7 @@ description: >
   covers using saved credentials without reading them (`ov privacy run`), and
   naming or rotating them.
 version: 2026.11.1
+disable-model-invocation: true
 ---
 
 # OpenViking Context
