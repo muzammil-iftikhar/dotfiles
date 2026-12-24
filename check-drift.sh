@@ -67,6 +67,7 @@ check_file openviking/openviking.service  "$HOME/.config/systemd/user/openviking
 # --- trees --------------------------------------------------------------------
 check_tree nvim "$HOME/.config/nvim"
 check_tree pi   "$HOME/.pi/agent"
+check_tree tmux-scripts "$HOME/.config/tmux/scripts"
 
 # --- the one symlink we care about -------------------------------------------
 link="$HOME/.tmux.conf"

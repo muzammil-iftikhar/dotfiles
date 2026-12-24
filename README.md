@@ -13,6 +13,7 @@ The repo is the backup; installing is always an explicit action you take.
 | `.zshrc` | primary shell config — the hub (oh-my-zsh, starship, PATH, tmux bootstrap) |
 | `.gitconfig` | identity, delta pager, meld difftool, gh credential helper |
 | `tmux.conf` | tmux config; live copy is `~/.config/tmux/tmux.conf`, with `~/.tmux.conf` symlinked to it |
+| `tmux-scripts/` | helper scripts `tmux.conf` calls (`pane-window-map.sh`) → `~/.config/tmux/scripts/` |
 | `starship.toml` | starship prompt (icon style, WSL-tuned scan timeout) |
 | `exa-wrapper.sh` | `ls` shim over `exa` (optional/legacy — unmaintained, successor is `eza`) |
 | `meld-wrapper.sh` | bridges git difftool/mergetool to Windows `meld.exe` via `wslpath` |
@@ -36,8 +37,10 @@ cp "$DOTFILES/starship.toml" ~/.config/starship/starship.toml
 cp "$DOTFILES/.gitconfig"  ~/.gitconfig
 
 # tmux
-mkdir -p ~/.config/tmux
+mkdir -p ~/.config/tmux/scripts
 cp "$DOTFILES/tmux.conf"   ~/.config/tmux/tmux.conf
+cp "$DOTFILES/tmux-scripts/"*.sh ~/.config/tmux/scripts/
+chmod +x ~/.config/tmux/scripts/*.sh
 ln -sfn ~/.config/tmux/tmux.conf ~/.tmux.conf
 
 # neovim
@@ -83,7 +86,7 @@ Exit 0 = repo matches the machine. It is read-only and masks the values that are
 blanked on purpose (API keys in `.zshrc`, `ov.conf`, `ovcli.conf`, `mcp.json`; pi's
 machine-specific `deviceId`), so those
 never show up as false drift. Files it compares: `.zshrc`, `.gitconfig`, `tmux.conf`,
-`starship.toml`, both wrappers, `openviking/*`, all of `nvim/` and `pi/`, and the
+`starship.toml`, both wrappers, `openviking/*`, `tmux-scripts/`, all of `nvim/` and `pi/`, and the
 `~/.tmux.conf` symlink.
 
 ## Refreshing the backup

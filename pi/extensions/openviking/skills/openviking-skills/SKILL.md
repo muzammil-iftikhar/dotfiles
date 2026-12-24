@@ -12,7 +12,6 @@ description: >
   "upload my skills", "save this as a skill", "迁移本地 skill", "把 skill 存到
   OpenViking", "新建一个 skill". Covers the add_skill tool, running a skill's
   helper files, and which local skills must stay local.
-disable-model-invocation: true
 ---
 
 # OpenViking Skills

@@ -4,7 +4,6 @@ description: Find active OpenViking Rules that apply to a planned action or resp
 metadata:
   vikingbot:
     always: true
-disable-model-invocation: true
 ---
 
 # OpenViking Rule Search
